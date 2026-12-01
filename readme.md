@@ -298,6 +298,7 @@ Some chains have an ERC-20 representation of their native currency to avoid the 
 Examples of such chains include:
   * Celo with [CELO](https://celoscan.io/address/0x471ece3750da237f93b8e339c536989b8978a438) (address `0x471EcE3750Da237f93B8E339c536989b8978a438`).
   * Polygon with [POL](https://polygonscan.com/token/0x0000000000000000000000000000000000001010) (address `0x0000000000000000000000000000000000001010`).
-  * zkSync Era with [ETH](https://era.zksync.network/token/0x000000000000000000000000000000000000800a) (address `0x000000000000000000000000000000000000800A`). 
+  * zkSync Era with [ETH](https://era.zksync.network/token/0x000000000000000000000000000000000000800a) (address `0x000000000000000000000000000000000000800A`).
+  * Arc with [USDC](https://explorer.arc.io/address/0x3600000000000000000000000000000000000000) (address `0x000000000000000000000000000000000000800A`). Note that the native USDC representation on Arc has 18 decimals while while the ERC-20 representation has 6 decimals. Read the [docs](https://docs.arc.io/build/evm-differences#usdc-as-the-native-gas-token) for more differences.
 
 This led to a [critical vulnerability in Uniswap V4](https://blog.openzeppelin.com/uniswap-v4-core-audit#erc-20-representation-of-native-currency-can-be-used-to-drain-native-currency-pools) for CELO network.
